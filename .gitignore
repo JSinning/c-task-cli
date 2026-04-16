@@ -361,3 +361,18 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Configuración local de desarrollo
+.env
+.env.local
+
+# Archivos de datos locales
+config.json
+
+# Logs de aplicación
+*.log
+
+# Editor/IDE adicionales
+.idea/
+*.swp
+*.swo
