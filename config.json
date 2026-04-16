@@ -1,0 +1,26 @@
+[
+  {
+    "id": 0,
+    "titulo": "task1",
+    "descripcion": "",
+    "estado": false,
+    "createAt": "4/15/2026 2:42:03 PM",
+    "updateAt": ""
+  },
+  {
+    "id": 1,
+    "titulo": "tasknew1",
+    "descripcion": "",
+    "estado": true,
+    "createAt": "4/15/2026 2:43:01 PM",
+    "updateAt": "4/16/2026 3:23:34 PM"
+  },
+  {
+    "id": 2,
+    "titulo": "task3",
+    "descripcion": "",
+    "estado": false,
+    "createAt": "4/15/2026 2:43:22 PM",
+    "updateAt": ""
+  }
+]
