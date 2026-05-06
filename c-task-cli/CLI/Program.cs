@@ -143,6 +143,11 @@ class Program
         rootCommand.Add(changedCommand);
         rootCommand.Add(doneCommand);
         rootCommand.Add(versionCommand);
+        bool es = true;
+        if (es)
+        {
+            Console.WriteLine("Es linea es verdad");
+        }
 
         return rootCommand.Parse(args).Invoke();
     }
