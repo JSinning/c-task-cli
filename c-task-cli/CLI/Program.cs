@@ -147,6 +147,8 @@ class Program
         if (es)
         {
             Console.WriteLine("Es linea es verdad");
+            Console.WriteLine("Es linea no sabia que hay una rama 2");
+            
         }
 
         return rootCommand.Parse(args).Invoke();
