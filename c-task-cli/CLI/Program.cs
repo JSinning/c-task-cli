@@ -143,6 +143,13 @@ class Program
         rootCommand.Add(changedCommand);
         rootCommand.Add(doneCommand);
         rootCommand.Add(versionCommand);
+        bool es = true;
+        if (es)
+        {
+            Console.WriteLine("Es linea es verdad");
+            Console.WriteLine("Es linea no sabia que hay una rama 2");
+            
+        }
 
         Console.WriteLine("Este es un comantrio prueba");
 
