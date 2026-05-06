@@ -144,6 +144,8 @@ class Program
         rootCommand.Add(doneCommand);
         rootCommand.Add(versionCommand);
 
+        Console.WriteLine("Este es un comantrio prueba");
+
         return rootCommand.Parse(args).Invoke();
     }
 }
