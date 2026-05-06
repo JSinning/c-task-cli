@@ -143,6 +143,8 @@ class Program
         rootCommand.Add(changedCommand);
         rootCommand.Add(doneCommand);
         rootCommand.Add(versionCommand);
+
+        // Esto esta listo par publicar tag 0.0.1gi8tr
         bool es = true;
         if (es)
         {
