@@ -145,10 +145,9 @@ class Program
         rootCommand.Add(versionCommand);
 
         // Esto esta listo par publicar tag 0.0.1gi8tr
-        bool es = true;
+        bool es = false;
         if (es)
         {
-            Console.WriteLine("Es linea es verdad");
             Console.WriteLine("Es linea no sabia que hay una rama 2");
             
         }
