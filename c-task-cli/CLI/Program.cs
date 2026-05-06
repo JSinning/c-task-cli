@@ -144,6 +144,16 @@ class Program
         rootCommand.Add(doneCommand);
         rootCommand.Add(versionCommand);
 
+        // Esto esta listo par publicar tag 0.0.1gi8tr
+        bool es = false;
+        if (es)
+        {
+            Console.WriteLine("Es linea no sabia que hay una rama 2");
+            
+        }
+
+        Console.WriteLine("Este es un comantrio prueba");
+
         return rootCommand.Parse(args).Invoke();
     }
 }
